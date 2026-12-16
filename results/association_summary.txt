@@ -1,0 +1,15 @@
+RGB frames: 798
+Depth frames: 798
+Candidate matches: 899
+
+========== Association Results ==========
+Matched pairs: 792
+Unmatched RGB: 6
+Unmatched Depth: 6
+RGB match rate: 99.248120 %
+Mean time difference: 6.300594 ms
+RMSE time difference: 8.015829 ms
+Max time difference: 17.230034 ms
+
+Saved: results/associations.txt
+Saved: results/association_errors.csv

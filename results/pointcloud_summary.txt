@@ -1,0 +1,18 @@
+RGB: rgb/1305031102.175304.png
+Depth: depth/1305031102.160407.png
+Image size: 640 x 480
+RGB channels: 3
+Depth channels: 1
+Depth type: CV_16UC1
+
+====== Point Cloud Results ======
+Total pixels: 307200
+Valid points: 229875
+Invalid depth pixels: 77325
+Valid ratio: 74.829102 %
+Min depth: 0.902600 m
+Max depth: 3.717400 m
+Mean depth: 1.427183 m
+
+Saved: results/pointcloud.ply
+Saved: results/rgbd_comparison.jpg

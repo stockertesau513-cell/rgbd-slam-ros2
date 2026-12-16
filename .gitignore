@@ -1,0 +1,33 @@
+# Dataset
+/data/
+
+# Python virtual environment
+/.venv/
+__pycache__/
+*.pyc
+
+# CMake build
+/build-linux/
+/build/
+
+# ROS 2 generated files
+/ros2_ws/build/
+/ros2_ws/install/
+/ros2_ws/log/
+
+# SLAM databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Large generated single-frame cloud
+/results/pointcloud.ply
+
+# Runtime logs
+*.log
+
+# Temporary files
+/*_ok.cpp
+*.swp
+*~

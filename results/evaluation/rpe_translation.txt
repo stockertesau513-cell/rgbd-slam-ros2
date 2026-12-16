@@ -1,0 +1,14 @@
+RPE w.r.t. translation part (m)
+for delta = 1 (frames) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.034067
+      mean	0.017885
+    median	0.016539
+       min	0.005422
+      rmse	0.019645
+       sse	0.007333
+       std	0.008127
+
+Plot saved to results/evaluation/rpe_translation_raw.png
+Plot saved to results/evaluation/rpe_translation_map.png

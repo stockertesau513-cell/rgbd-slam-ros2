@@ -1,0 +1,4 @@
+Metric,Before_Optimization,After_Optimization,Unit
+ATE_RMSE,0.045056,0.014245,m
+RPE_Translation_RMSE,0.020645,0.019645,m
+RPE_Rotation_RMSE,1.058857,0.937908,deg

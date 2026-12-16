@@ -1,0 +1,40 @@
+--------------------------------------------------------------------------------
+Loaded 3000 stamps and poses from: data/rgbd_dataset_freiburg1_xyz/groundtruth.txt
+Loaded 20 stamps and poses from: results/slam/export/fr1_xyz_camera_poses.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 20 of max. 20 possible matching timestamps between...
+	data/rgbd_dataset_freiburg1_xyz/groundtruth.txt
+and:	results/slam/export/fr1_xyz_camera_poses.txt
+..with max. time diff.: 0.02 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[-0.72042889 -0.05089688 -0.69165867]
+ [ 0.02700651 -0.99860585  0.04535425]
+ [-0.69300279  0.01399523  0.72079905]]
+Translation of alignment:
+[1.18917651 0.62190612 1.47613985]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 20 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.024663
+      mean	0.012975
+    median	0.011553
+       min	0.004646
+      rmse	0.014245
+       sse	0.004059
+       std	0.005879
+
+--------------------------------------------------------------------------------
+Plotting results... 
+Plot saved to results/evaluation/ape_raw.png
+Plot saved to results/evaluation/ape_map.png
+--------------------------------------------------------------------------------
+Saving results to results/evaluation/ape.zip...

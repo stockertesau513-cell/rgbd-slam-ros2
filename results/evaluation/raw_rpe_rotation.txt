@@ -1,0 +1,14 @@
+RPE w.r.t. rotation angle in degrees (deg)
+for delta = 1 (frames) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	1.889488
+      mean	0.926211
+    median	0.940090
+       min	0.210929
+      rmse	1.058857
+       sse	21.302399
+       std	0.513140
+
+Plot saved to results/evaluation/raw_rpe_rotation_raw.png
+Plot saved to results/evaluation/raw_rpe_rotation_map.png
